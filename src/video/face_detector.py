@@ -1,5 +1,6 @@
-import cv2
 from typing import List, Tuple
+
+import cv2
 
 
 class FaceDetector:

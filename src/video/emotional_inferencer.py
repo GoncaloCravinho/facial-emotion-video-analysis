@@ -1,8 +1,9 @@
-import torch
-import torch.nn.functional as F
+from typing import Dict, Tuple, List
+
 import cv2
 import numpy as np
-from typing import Dict, Tuple, List
+import torch
+import torch.nn.functional as F
 
 
 class EmotionInferencer:
