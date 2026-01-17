@@ -1,0 +1,43 @@
+# Virtual environment
+.venv/
+venv/
+.env
+.env/
+
+# Checkpoints (only final model is versioned)
+checkpoints/*
+!checkpoints/best_model_multidataset.pt
+
+# Datasets (keep structure + README only)
+data/raw/**
+!data/raw/README.md
+
+# Input videos (local only)
+data/videos/**
+
+# Output artifacts (ignore by default)
+outputs/**
+
+# OS / IDE noise
+.DS_Store
+.idea/
+
+# Logs / temp files
+*.log
+*.tmp
+
+# Python cache / compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Tooling caches
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+
+
+
+
